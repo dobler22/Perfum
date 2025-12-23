@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfum | Erick</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="image.png">
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-content">
+    <img src="image.png" alt="Logo Perfum Erick" class="logo">
+    <h1>Perfum <span>Erick</span></h1>
+    <p>
+      En un mundo efímero donde los momentos se desvanecen,
+      lleva contigo una fragancia que graba tu esencia en el tiempo.
+    </p>
+    <button onclick="scrollToProducts()">Descubrir colección</button>
+  </div>
+</header>
+
+<section class="filters">
+  <button class="active" onclick="filterCategory('Todos', event)">Todos</button>
+  <button onclick="filterCategory('Mujer', event)">Mujer</button>
+  <button onclick="filterCategory('Hombre', event)">Hombre</button>
+  <button onclick="filterCategory('Unisex', event)">Unisex</button>
+</section>
+
+<!-- CONTENEDOR GENERAL -->
+<section class="products-layout">
+
+  <!-- STOCK DISPONIBLE -->
+  <aside class="stock">
+    <h2>Stock disponible</h2>
+
+    <div class="stock-grid">
+      <img src="stock/1.jpeg" alt="Stock perfume" onclick="buyStock('Perfume en stock')">
+      <img src="stock/2.jpeg" alt="Stock perfume" onclick="buyStock('Perfume en stock')">
+      <img src="stock/3.jpeg" alt="Stock perfume" onclick="buyStock('Perfume en stock')">
+      <img src="stock/4.jpeg" alt="Stock perfume" onclick="buyStock('Perfume en stock')">
+      <img src="stock/5.jpeg" alt="Stock perfume" onclick="buyStock('Perfume en stock')">
+      <img src="stock/6.jpeg" alt="Stock perfume" onclick="buyStock('Perfume en stock')">
+      <img src="stock/7.jpeg" alt="Stock perfume" onclick="buyStock('Perfume en stock')">
+      <img src="stock/8.jpeg" alt="Stock perfume" onclick="buyStock('Perfume en stock')">
+      <img src="stock/9.jpeg" alt="Stock perfume" onclick="buyStock('Perfume en stock')">
+      <img src="stock/10.jpeg" alt="Stock perfume" onclick="buyStock('Perfume en stock')">
+      <img src="stock/11.jpeg" alt="Stock perfume" onclick="buyStock('Perfume en stock')">
+    </div>
+  </aside>
+
+  <!-- PRODUCTOS POR ENCARGO -->
+  <section class="products" id="products"></section>
+
+</section>
+
+<footer>
+  © 2025 Perfum Erick · Compra directa por WhatsApp
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
